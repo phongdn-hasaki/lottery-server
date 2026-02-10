@@ -1,0 +1,9 @@
+{
+  "//": "Copy this file to config.local.json and chỉnh sửa giá trị theo môi trường của bạn.",
+  "hostPassword": "changeme",
+  "telegramEnabled": false,
+  "telegramBotToken": "",
+  "telegramChatId": ""
+}
+
+
